@@ -16,9 +16,9 @@ Hi there! I'm Noah, a Christ follower, AI Enablement Engineer, Cloud Engineer, a
   <img src="assets/logos/coder.svg" alt="Coder" height="45"/>
   <img src="assets/logos/middleby.svg" alt="Middleby" height="45"/>
   <img src="assets/logos/msi.svg" alt="MSI - Millennial Specialty Insurance" height="45"/>
-  <img src="assets/logos/diligent-robotics.png" alt="Diligent Robotics" height="45" style="background-color: white; border-radius: 8px; padding: 4px;"/>
-  <img src="assets/logos/charles-schwab.svg" alt="Charles Schwab" height="45" style="background-color: white; border-radius: 8px; padding: 4px;"/>
-  <img src="assets/logos/best-buy.svg" alt="Best Buy" height="45" style="background-color: white; border-radius: 8px; padding: 4px;"/>
+  <img src="assets/logos/diligent-robotics.svg" alt="Diligent Robotics" height="45"/>
+  <img src="assets/logos/charles-schwab.svg" alt="Charles Schwab" height="45"/>
+  <img src="assets/logos/best-buy.svg" alt="Best Buy" height="45"/>
 </p>
 
 ## Tools and Tech

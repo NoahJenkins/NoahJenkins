@@ -1,6 +1,8 @@
-Hi there! I'm Noah, a Christ follower, Cloud Engineer, and Full Stack Software Developer with a passion for building meaningful technology solutions.
+Hi there! I'm Noah, a Christ follower, AI Enablement Engineer, Cloud Engineer, and Full Stack Software Developer with a passion for building meaningful technology solutions.
 
-- 🔭 I'm a Cloud Engineer at Middleby, where I excel in Azure administration, setting up and managing resources, and building automated workflows using Powershell and Bicep.
+- 🤖 I'm an AI Enablement Engineer at Coder, where I manage multiple AI platforms, build AI-powered workflows, and train people to use AI to build their own tools.
+
+- ☁️ As a Cloud Engineer, I specialize in Azure administration, setting up and managing cloud resources, and automating infrastructure and workflows with Terraform, Bicep, and PowerShell.
 
 - 💻 As a full stack Software Developer, I have experience building web and mobile apps, specializing in using React, Next.js with Typescript. 
 
@@ -11,11 +13,12 @@ Hi there! I'm Noah, a Christ follower, Cloud Engineer, and Full Stack Software D
 ## Where I've Worked
 
 <p align="left">
-  <img src="assets/logos/middleby.png" alt="Middleby" height="45" style="background-color: white; border-radius: 8px; padding: 4px;"/>
-  <img src="assets/logos/msi.png" alt="MSI - Millennial Specialty Insurance" height="45" style="background-color: white; border-radius: 8px; padding: 4px;"/>
-  <img src="assets/logos/diligent-robotics.png" alt="Diligent Robotics" height="45" style="background-color: white; border-radius: 8px; padding: 4px;"/>
-  <img src="assets/logos/charles-schwab.svg" alt="Charles Schwab" height="45" style="background-color: white; border-radius: 8px; padding: 4px;"/>
-  <img src="assets/logos/best-buy.svg" alt="Best Buy" height="45" style="background-color: white; border-radius: 8px; padding: 4px;"/>
+  <img src="assets/logos/coder.svg" alt="Coder" height="45"/>
+  <img src="assets/logos/middleby.svg" alt="Middleby" height="45"/>
+  <img src="assets/logos/msi.svg" alt="MSI - Millennial Specialty Insurance" height="45"/>
+  <img src="assets/logos/diligent-robotics.svg" alt="Diligent Robotics" height="45"/>
+  <img src="assets/logos/charles-schwab.svg" alt="Charles Schwab" height="45"/>
+  <img src="assets/logos/best-buy.svg" alt="Best Buy" height="45"/>
 </p>
 
 ## Tools and Tech
@@ -27,19 +30,20 @@ Hi there! I'm Noah, a Christ follower, Cloud Engineer, and Full Stack Software D
   <img src="assets/icons/digitalocean.svg" alt="DigitalOcean" width="48" height="48"/>
   <img src="assets/icons/docker.svg" alt="Docker" width="48" height="48"/>
   <img src="assets/icons/github-actions.svg" alt="GitHub Actions" width="48" height="48"/>
+  <img src="assets/icons/terraform.svg" alt="Terraform" width="48" height="48"/>
   <img src="assets/icons/cloudflare.svg" alt="Cloudflare" width="48" height="48"/>
   <img src="assets/icons/vercel.svg" alt="Vercel" width="48" height="48" style="background-color: white; border-radius: 8px; padding: 4px;"/>
   <img src="assets/icons/typescript.svg" alt="TypeScript" width="48" height="48"/>
   <img src="assets/icons/nodejs.svg" alt="Node.js" width="48" height="48"/>
-  <img src="assets/icons/react.svg" alt="React" width="48" height="48"/>
   <img src="assets/icons/sqlite.svg" alt="SQLite" width="48" height="48"/>
-  <img src="assets/icons/openai-codex.svg" alt="OpenAI Codex" width="48" height="48" style="background-color: white; border-radius: 8px; padding: 4px;"/>
   <img src="assets/icons/claude.svg" alt="Claude" width="48" height="48" style="background-color: white; border-radius: 8px; padding: 4px;"/>
+  <img src="assets/icons/t3-code.svg" alt="T3 Code" width="48" height="48"/>
 </p>
 
 ### Other Languages and Tools I Have Used
 
 <p align="left">
+  <img src="assets/icons/react.svg" alt="React" width="40" height="40"/>
   <img src="assets/icons/nextjs.svg" alt="Next.js" width="40" height="40" style="background-color: white; border-radius: 8px; padding: 4px;"/>
   <img src="assets/icons/expo.svg" alt="Expo" width="40" height="40" style="background-color: white; border-radius: 8px; padding: 4px;"/>
   <img src="assets/icons/bun.svg" alt="Bun.js" width="40" height="40" style="background-color: #1a1a1a; border-radius: 8px; padding: 4px;"/>
@@ -49,8 +53,8 @@ Hi there! I'm Noah, a Christ follower, Cloud Engineer, and Full Stack Software D
   <img src="assets/icons/bicep.png" alt="Bicep" width="40" height="40"/>
   <img src="assets/icons/postgresql.svg" alt="PostgreSQL" width="40" height="40"/>
   <img src="assets/icons/aws.svg" alt="AWS" width="60" height="40"/>
-  <img src="assets/icons/terraform.svg" alt="Terraform" width="40" height="40"/>
   <img src="assets/icons/github-copilot.svg" alt="GitHub Copilot" width="40" height="40" style="background-color: white; border-radius: 8px; padding: 4px;"/>
+  <img src="assets/icons/openai-codex.svg" alt="OpenAI Codex" width="40" height="40" style="background-color: white; border-radius: 8px; padding: 4px;"/>
 </p>
 
 ### My Most Used Languages
